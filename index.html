@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="x-dns-prefetch-control" content="off">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Krishna Faujdar</title>
+  <link rel="icon" href="art/icon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="public.js"></script>
+  <script defer src="match.js"></script>
+  <script defer src="art/landscape.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body data-view="profile" data-model="off">
+  <svg aria-hidden="true" class="icons" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <symbol id="person" viewBox="0 0 24 24"><circle cx="12" cy="7.5" r="4"/><path d="M4.5 21v-1a7.5 6 0 0 1 15 0v1"/></symbol>
+      <symbol id="leaf" viewBox="0 0 24 24"><path d="M12 21v-5C12 10 15 4 22 4c0 7-3.5 9-9.5 9M12 17C12 11 8 9 2 9c0 6 4 8 10 8Z"/></symbol>
+      <symbol id="star" viewBox="0 0 24 24"><path d="m12 2 2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2Z"/></symbol>
+      <symbol id="list" viewBox="0 0 24 24"><path d="M8 6h13M8 12h13M8 18h13M3 6h.5M3 12h.5M3 18h.5"/></symbol>
+      <symbol id="terminal" viewBox="0 0 24 24"><path d="m4 6 6 6-6 6m9 0h7"/></symbol>
+      <symbol id="bubble" viewBox="0 0 24 24"><path d="M3 11.5C3 6.8 6.8 3 12.1 3 17.2 3 21 6.6 21 11.5S17.1 20 12 20c-1.5 0-2.8-.2-4-.8L3 21l1.6-5A8 8 0 0 1 3 11.5Z"/></symbol>
+      <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></symbol>
+      <symbol id="moon" viewBox="0 0 24 24"><path d="M20.7 14A9 9 0 0 1 10 3.3 9 9 0 1 0 20.7 14Z"/></symbol>
+      <symbol id="work" viewBox="0 0 24 24"><rect x="2.5" y="6.5" width="19" height="14" rx="2.4"/><path d="M8.5 6V4.6C8.5 3.7 9 3 10 3h4c1 0 1.5.7 1.5 1.6V6M3 11q9 4 18 0M12 12.9v2"/></symbol>
+      <symbol id="school" viewBox="0 0 24 24"><path d="m1 9 11-5.5L23 9l-11 5.5L1 9Zm4 2v5.5q7 6 14 0V11m3-1.5v7"/></symbol>
+      <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+      <symbol id="outbound" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+      <symbol id="plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+      <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+      <symbol id="search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.75"/><path d="m15 15 6 6"/></symbol>
+    </defs>
+  </svg>
+  <a class="skip" href="#chooser">Skip to design switcher</a>
+  <main>
+    <noscript>This local preview needs JavaScript to show the profile, designs and public FAQ.</noscript>
+    <article class="profile" data-page="profile">
+      <button class="lighting" aria-label="Switch to dark mode" title="Switch to dark mode">
+        <svg class="icon" aria-hidden="true"><use href="#moon"/></svg>
+      </button>
+      <div class="profile-sheet">
+        <svg id="mountains" aria-hidden="true" viewBox="0 0 600 200" fill="currentColor"></svg>
+        <h1 data-fact="name">Krishna Faujdar</h1>
+        <div class="affiliations">
+          <span><svg class="icon" aria-hidden="true"><use href="#work"/></svg><span data-fact="job"></span></span>
+          <span><svg class="icon" aria-hidden="true"><use href="#school"/></svg><span data-fact="school"></span></span>
+        </div>
+        <p>I’m interested in <span data-fact="interests"></span>.</p>
+        <div class="actions">
+          <button class="talk" data-talk><svg class="icon" aria-hidden="true"><use href="#bubble"/></svg>Talk to me</button>
+          <nav class="profiles" aria-label="Public profiles"></nav>
+        </div>
+        <div class="work-record"></div>
+      </div>
+    </article>
+
+    <article class="garden" data-page="garden" hidden>
+      <header>
+        <div class="byline">
+          <svg viewBox="0 0 40 56" fill="currentColor" aria-hidden="true">
+            <path d="M4 54Q18 35 23 14M15 36 8 21M21 22l11-6" fill="none" stroke="currentColor" stroke-width="2"/>
+            <path d="M21 23Q14 9 29 1q2 13-8 22m-8 10Q2 29 3 15q9 1 10 18m1 3q7-14 23-11-5 11-23 11m6-12q8-14 19-14-3 9-19 14M9 45q9-9 21-5-6 7-21 5"/>
+          </svg>
+          <span data-fact="name"></span>
+        </div>
+        <button class="talk" data-talk>Talk to me <svg class="icon" aria-hidden="true"><use href="#bubble"/></svg></button>
+      </header>
+      <section class="garden-intro">
+        <div>
+          <h1>Digital <em>garden</em></h1>
+          <p>A small collection of questions about <span data-fact="interests"></span>.</p>
+          <div class="garden-bio"><span data-fact="job"></span> <i aria-hidden="true">✳</i> <span data-fact="school"></span></div>
+          <nav class="profiles" aria-label="Public profiles"></nav>
+        </div>
+        <img src="art/garden.svg" width="440" height="330" alt="">
+      </section>
+      <div class="work-record"></div>
+      <section class="garden-bed">
+        <h2>Questions to explore</h2>
+        <div class="notes"></div>
+      </section>
+    </article>
+
+    <article class="play" data-page="play" hidden>
+      <div class="sky">
+        <header>
+          <div class="sticker">
+            <svg viewBox="0 0 60 60" aria-hidden="true">
+              <g stroke="currentColor" stroke-width="3" stroke-linejoin="round">
+                <path fill="#ffcf49" d="M20 11Q31-7 40 11 60 8 52 26 67 40 47 44 45 62 30 51 14 63 12 44-6 39 8 25 1 9 20 11Z"/>
+                <path fill="none" stroke-linecap="round" d="M23 22v5m12-5v5m-15 7q10 13 19-1"/>
+              </g>
+            </svg>
+            <span data-fact="name"></span>
+          </div>
+          <button class="talk" data-talk><svg class="icon" aria-hidden="true"><use href="#bubble"/></svg>Talk to me</button>
+        </header>
+        <div class="play-hero">
+          <div>
+            <h1>Hey, I’m<br><span data-fact="first"></span><b>!</b></h1>
+            <p>I’m an <strong data-fact="job"></strong> with an interest in <span data-fact="interests"></span>.</p>
+            <div class="actions">
+              <div class="play-school"><svg class="icon" aria-hidden="true"><use href="#school"/></svg><span data-fact="school"></span></div>
+              <nav class="profiles" aria-label="Public profiles"></nav>
+            </div>
+          </div>
+          <img src="art/desk.svg" alt="" width="580" height="430">
+        </div>
+        <svg class="wave" aria-hidden="true" viewBox="0 0 1440 70" preserveAspectRatio="none"><path fill="currentColor" d="M0 18Q240 85 550 33T1120 30T1440 14V70H0Z"/></svg>
+      </div>
+      <div class="work-record"></div>
+      <section class="play-content">
+        <h2>What I’m curious about</h2>
+        <div class="topic-buttons" role="group" aria-label="Choose a topic"></div>
+        <div class="example" aria-live="polite"></div>
+      </section>
+    </article>
+
+    <article class="index" data-page="index" hidden>
+      <header>
+        <h1 data-fact="name"></h1>
+        <div class="search">
+          <svg class="icon" aria-hidden="true"><use href="#search"/></svg>
+          <input type="search" autocomplete="off" spellcheck="false" aria-label="Filter index" placeholder="Filter index">
+          <kbd aria-hidden="true">/</kbd>
+        </div>
+      </header>
+      <div class="index-labels"><span>No.</span><span>Entry</span><span>Category</span></div>
+      <div class="entries"></div>
+      <p class="empty" role="status" hidden>No matching entries. <button>Clear filter</button></p>
+      <div class="index-bottom">
+        <button class="talk" data-talk>Talk to me <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+        <span>Public FAQ</span>
+      </div>
+    </article>
+
+    <article class="retro" data-page="retro" hidden>
+      <div class="retro-window">
+        <header>
+          <span><svg class="icon" aria-hidden="true"><use href="#terminal"/></svg>krishna.txt</span>
+          <button class="palette" aria-label="Switch to night palette" title="Switch to night palette"><svg class="icon" aria-hidden="true"><use href="#moon"/></svg></button>
+        </header>
+        <div class="retro-page">
+          <div class="hello">
+            <div>
+              <h1>Hi! I’m <span data-fact="name"></span>.</h1>
+              <p><span data-fact="job"></span><br><span data-fact="school"></span></p>
+            </div>
+            <svg class="cat" aria-hidden="true" viewBox="0 0 40 34" shape-rendering="crispEdges">
+              <path fill="currentColor" d="M4 3h3v2h3v2h3v2h9V7h3V5h3V3h3v17h-2v3h-2v2h2v2h3v-8h2v-2h4v2h2v9h-2v3h-3v2H4v-2H2v-4h3v-4H3v-3H1v-8h3z"/>
+              <path fill="#f5b568" d="M6 7h2v2h3v2h13V9h3V7h2v13h-2v2H7v-2H4v-7h2zm2 17h16v2h2v4h-4v-3h-2v3H11v-3H9v3H5v-2h3zm21 6h6v-3h2v-7h-2v8h-6z"/>
+              <path fill="currentColor" d="M9 14h2v4H9zm12 0h2v4h-2zm-6 3h2v2h-2zm-2 2h2v1h-2zm4 0h2v1h-2zM13 11h2v3h-2zm4 0h2v3h-2z"/>
+              <path fill="#f06b80" d="M6 18h3v2H6zm17 0h3v2h-3zM16 2h2V1h2v3h-1v1h-1v1h-2V5h-1V4h-1V1h2z"/>
+            </svg>
+          </div>
+          <p>I’m into <span data-fact="interests"></span>.</p>
+          <div class="actions">
+            <button class="talk" data-talk><span aria-hidden="true">&gt;_</span> Talk to me</button>
+            <nav class="profiles" aria-label="Public profiles"></nav>
+          </div>
+          <div class="work-record"></div>
+          <div class="shortcuts" aria-label="Quick questions"></div>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <nav id="chooser" aria-label="Compare designs" tabindex="-1">
+    <a href="#profile" aria-current="page"><svg class="icon" aria-hidden="true"><use href="#person"/></svg>Profile</a>
+    <a href="#garden"><svg class="icon" aria-hidden="true"><use href="#leaf"/></svg>Garden</a>
+    <a href="#play"><svg class="icon" aria-hidden="true"><use href="#star"/></svg>Play</a>
+    <a href="#index"><svg class="icon" aria-hidden="true"><use href="#list"/></svg>Index</a>
+    <a href="#retro"><svg class="icon" aria-hidden="true"><use href="#terminal"/></svg>Retro</a>
+  </nav>
+
+  <dialog aria-labelledby="chat-title" aria-describedby="disclosure">
+    <div class="dialog-content">
+      <header>
+        <h2 id="chat-title">Talk to me</h2>
+        <button class="close" aria-label="Close Talk to me" autofocus><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button>
+      </header>
+      <p id="disclosure"><strong>Local FAQ</strong> · Only approved public facts. No AI model is enabled and this doesn’t message Krishna.</p>
+      <div class="suggestions" role="group" aria-label="Suggested questions"></div>
+      <div class="exchange" aria-live="polite" aria-atomic="true" hidden>
+        <p class="asked"></p>
+        <p class="source" hidden></p>
+        <p class="reply" tabindex="-1"></p>
+        <div class="profiles" hidden></div>
+      </div>
+      <details class="evidence" hidden>
+        <summary>Check the public facts <svg class="icon" aria-hidden="true"><use href="#plus"/></svg></summary>
+        <dl></dl>
+      </details>
+      <div class="model-option" hidden>
+        <p id="model-notice"></p>
+        <div>
+          <button class="try-model" aria-describedby="model-notice">Ask local model</button>
+          <button class="skip-model">Skip model</button>
+        </div>
+      </div>
+      <div class="model-wait" hidden>
+        <span role="status">Writing a reply…</span>
+        <button class="cancel-model">Cancel</button>
+      </div>
+      <div class="consent" hidden>
+        <p>Save this question on this computer for Krishna to review? Anyone with access to the project folder can read it. Leave out personal details.</p>
+        <div><button class="save">Yes, save locally</button><button class="decline">No thanks</button></div>
+      </div>
+      <p class="outcome" role="status"></p>
+      <form autocomplete="off">
+        <div class="question-label">
+          <label for="question">Ask about Krishna</label>
+          <button class="reset-talk" type="button" hidden>Start over</button>
+        </div>
+        <div>
+          <input id="question" required maxlength="300" placeholder="Type a question…" spellcheck="false">
+          <button aria-label="Ask question" type="submit"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+        </div>
+      </form>
+    </div>
+  </dialog>
+</body>
+</html>

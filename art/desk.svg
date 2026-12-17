@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 430" stroke="#152441" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+  <!-- A little reading companion with a pair of very large headphones. -->
+  <defs>
+    <g id="spark" fill="#ffdb51" stroke-width="3.5"><path d="M0-21Q1-2 16 0 1 3 0 21-2 3-16 0-2-2 0-21Z"/></g>
+    <g id="cloud" fill="#fffefa" stroke="#b5dff6" stroke-width="3">
+      <path d="M-55 0q-1-20 21-20 8-43 47-14 23-4 28 15Q66-21 65 0Z"/>
+      <path d="M-38 9h16m9 0h42"/>
+    </g>
+  </defs>
+  <use href="#cloud" transform="translate(99 125) scale(.75)"/>
+  <use href="#cloud" transform="translate(470 81) scale(.95)"/>
+  <use href="#spark" transform="translate(150 55) scale(.9)"/>
+  <use href="#spark" transform="translate(114 69) scale(.48)"/>
+  <use href="#spark" transform="translate(436 172) scale(.87)"/>
+  <use href="#spark" transform="translate(537 213) scale(.55)"/>
+  <ellipse cx="301" cy="382" rx="265" ry="17" fill="#b6dcf5" stroke="none"/>
+  <!-- Table -->
+  <path fill="#ffb759" d="M34 348H552v26H34z"/>
+  <path fill="#ffda86" d="m34 348 36-36h450l32 36Z"/>
+  <path d="M52 361h32m11 0h7m381 0h52" stroke-width="3"/>
+  <!-- Plant -->
+  <path fill="#53ca86" d="M104 273q-60-8-63-61 45-3 63 61Zm2-5q-42-62 1-99 35 40-1 99Zm2 6q-1-53 50-66-4 55-50 66Z"/>
+  <path d="M106 282v-77m0 74-43-44m44 42 30-44" stroke-width="3.5" fill="none"/>
+  <path fill="#ea6447" d="M73 286h65l-10 44H84Z"/>
+  <path d="M90 296h38l-3 13H95Z" fill="#cc4b30" stroke="none"/>
+  <rect x="67" y="273" width="78" height="22" rx="6" fill="#ff8660"/>
+  <path d="M78 282h21" stroke="#ffcaa0"/>
+  <!-- Torso and left arm -->
+  <path d="M200 313q-20-106 77-109 90-4 92 117Z" fill="#4166f4"/>
+  <path fill="#fdf9e7" d="M252 210v29q18 27 42 2v-35Z"/>
+  <path d="M294 280q-9-45 30-43 49 1 66 73l-64 5" fill="#4166f4"/>
+  <path d="m308 265 12 38" fill="none"/>
+  <rect x="318" y="282" width="69" height="35" rx="17" fill="#3351be" transform="rotate(-6 352 299)"/>
+  <!-- Headband and ear cups -->
+  <g transform="rotate(-7 268 160)">
+    <path fill="#ffa843" d="M159 164C142-9 388-13 373 161h-19C366 12 161 18 179 163Z"/>
+    <rect x="152" y="122" width="52" height="78" rx="24" fill="#ffbd46"/>
+    <rect x="174" y="77" width="192" height="150" rx="58" fill="#d7e0ee"/>
+    <rect x="186" y="76" width="180" height="144" rx="57" fill="#fffefa" stroke="none"/>
+    <path d="M219 79q28-9 96-1 42 5 50 54" fill="none"/>
+    <rect x="212" y="113" width="155" height="92" rx="41" fill="#233253"/>
+    <path d="M231 139q8-13 25-13m9 0h8" stroke="#475a82" fill="none" stroke-width="6"/>
+    <path d="M264 149v13m66-13v13" stroke="#a8ffff" stroke-width="10"/>
+    <path d="M286 168q10 15 20 0" fill="none" stroke="#a8ffff"/>
+    <path d="M246 174h12m75 0h12" stroke="#ff8b7b" stroke-width="6"/>
+    <rect x="149" y="121" width="57" height="89" rx="25" fill="#ffcc4f"/>
+    <rect x="142" y="130" width="44" height="70" rx="20" fill="#ffae3b"/>
+    <path d="M153 157q0-15 11-15" stroke="#ffe385" fill="none"/>
+    <path d="m167 160-8 10h10l-7 10" stroke-width="3.5" fill="none"/>
+  </g>
+  <path d="M165 217c-11 33-12 82 40 89" fill="none"/>
+  <!-- Keyboard, paw -->
+  <path fill="#fffefa" d="m219 308 115-3 37 32-141 3Z"/>
+  <path d="m274 320 49-1m-45 10 59-1" stroke-dasharray="7 7" stroke-width="4"/>
+  <path fill="#4166f4" d="M212 252q-14 3-25 15c-30 34-10 71 34 61l11-52"/>
+  <rect x="201" y="268" width="35" height="65" rx="15" fill="#3351be" transform="rotate(14 218 300)"/>
+  <path d="M232 288q32-8 39 23 3 10-9 11l-32-2q-14-16 2-32Z" fill="#fffefa"/>
+  <path d="m246 307 3 13m7-14 5 14" stroke-width="3.5"/>
+  <!-- Laptop -->
+  <path fill="#7796ff" d="m294 317 27-107q2-8 11-9l154-9q10-1 8 12L466 318Z"/>
+  <path fill="#a7bbff" stroke-width="3" d="m303 317 27-105q1-5 9-5l149-9q6 0 5 6l-27 114Z"/>
+  <path fill="#eff5ff" d="M268 318h204l-5 13q-2 6-11 6H290q-17-1-22-19Z"/>
+  <path d="M351 324h42" stroke-width="3"/>
+  <g transform="translate(395 265) rotate(-9)" stroke-width="3.5">
+    <path fill="#ffec88" d="M0-26 9-9 28-8 15 6 17 24 0 16-18 24-14 6-27-8-9-9Z"/>
+    <path d="M-6-4v5M6-4v5" stroke-width="3"/>
+  </g>
+  <!-- Little marks of concentration -->
+  <path fill="none" d="m358 60 15-23m-3 31 25-10m-13 24 14 1" stroke="#284be3" stroke-width="6"/>
+  <g stroke-width="3.7" transform="rotate(10 510 147)">
+    <path fill="#f9a2c9" d="M502 156v-39l25-5v35h-8v-24l-10 2v31Z"/>
+    <ellipse fill="#f9a2c9" cx="499" cy="156" rx="10" ry="7"/>
+    <ellipse fill="#f9a2c9" cx="517" cy="148" rx="10" ry="7"/>
+  </g>
+</svg>
